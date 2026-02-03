@@ -1,5 +1,5 @@
 import os
-os.system('sudo pacman -S tk curl zsh')
+os.system('sudo apt install tk curl zsh')
 from tkinter import *
 def zsh ():
     os.system('sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"')
